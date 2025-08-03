@@ -22,7 +22,7 @@ Este projeto é uma página web simples que permite ao usuário digitar um núme
 
 ## 🌐 Acesse o projeto online
 
-🔗 [Clique aqui para visualizar no GitHub Pages](https://aline-mmiranda.github.io/nome-do-repositorio)
+🔗 [Clique aqui para visualizar no GitHub Pages](https://aline-mmiranda.github.io/tabuada/)
 
 
 
